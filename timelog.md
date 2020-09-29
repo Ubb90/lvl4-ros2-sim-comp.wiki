@@ -40,5 +40,6 @@
 
 * *2 hours* looking through the c++ api documentation for openVR and the python implementation of their methods
 * *2 hours* Coding of a basic program with lots of experimentation to understand the api
+* *1.5 hours* Adding a python file to calculate total hours spent on the project 
 
-## Total Hours = 10.5
+## Total Hours = 12.0
