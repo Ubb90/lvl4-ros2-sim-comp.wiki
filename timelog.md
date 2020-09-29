@@ -40,3 +40,5 @@
 
 * *2 hours* looking through the c++ api documentation for openVR and the python implementation of their methods
 * *2 hours* Coding of a basic program with lots of experimentation to understand the api
+
+## Total Hours = 10.5
