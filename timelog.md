@@ -36,11 +36,15 @@
 
 * *1 hours* Started working with pyopenvr to get a basic program working
   
-## 29 Sep 2019
+## 29 Sep 2020
 
 * *2 hours* looking through the c++ api documentation for openVR and the python implementation of their methods
 * *2 hours* Coding of a basic program with lots of experimentation to understand the api
 * *1.5 hours* Adding a python file to calculate total hours spent on the project 
-* *0.5 hours* Getting pre-commit hook to work
+* *0.5 hour* Getting pre-commit hook to work
 
-## Total Hours = 12.5
+## 30 Sep 2020
+
+* *1.5 hour* Creating a publisher for Ros2 and moving the data receiver into it
+
+## Total Hours = 14.0
