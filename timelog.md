@@ -56,6 +56,7 @@
 
 * *0.5 hours* Compiling Library
 * *1 hours* Installing and understanding Ignition (Its stupid)
-* *1 hours* Understanding and setting up MoveIt 2
+* *1 hours* Understanding and setting up MoveIt 2 (Not done. No documentation for moveit2)
+* *1 hours* Trying to get rviz model to show in Gazebo or Ignition
 
-## Total Hours = 19.5
+## Total Hours = 20.5
