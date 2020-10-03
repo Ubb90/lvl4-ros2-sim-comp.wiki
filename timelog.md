@@ -34,7 +34,7 @@
 
 ## 28 Sep 2020
 
-* *1 hours* Started working with pyopenvr to get a basic program working
+* *1 hour* Started working with pyopenvr to get a basic program working
   
 ## 29 Sep 2020
 
@@ -47,4 +47,15 @@
 
 * *1.5 hour* Creating a publisher for Ros2 and moving the data receiver into it
 
-## Total Hours = 14.0
+## 1 Oct 2020
+
+* *1 hour* Looking for ROS2 compatible robot to test
+* *2 hours* Improving the publisher to better handle inorder connection (see commit)
+
+## 3 Oct 2020
+
+* *0.5 hours* Compiling Library
+* *1 hours* Installing and understanding Ignition (Its stupid)
+* *1 hours* Understanding and setting up MoveIt 2
+
+## Total Hours = 19.5
