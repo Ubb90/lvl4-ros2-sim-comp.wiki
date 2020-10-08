@@ -55,8 +55,15 @@
 ## 3 Oct 2020
 
 * *0.5 hours* Compiling Library
-* *1 hours* Installing and understanding Ignition (Its stupid)
-* *1 hours* Understanding and setting up MoveIt 2 (Not done. No documentation for moveit2)
-* *1 hours* Trying to get rviz model to show in Gazebo or Ignition
+* *1 hour* Installing and understanding Ignition (Its stupid)
+* *1 hour* Understanding and setting up MoveIt 2 (Not done. No documentation for moveit2)
+* *1 hour* Trying to get rviz model to show in Gazebo or Ignition
 
-## Total Hours = 20.5
+
+## Week 3
+
+## 8 Oct 2020
+
+* *2 hour* Using [dolly](https://github.com/chapulina/dolly) to understand how to use ignition
+
+## Total Hours = 22.5
