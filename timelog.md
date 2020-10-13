@@ -32,27 +32,27 @@
 
 ## Week 2
 
-## 28 Sep 2020
+### 28 Sep 2020
 
 * *1 hour* Started working with pyopenvr to get a basic program working
   
-## 29 Sep 2020
+### 29 Sep 2020
 
 * *2 hours* looking through the c++ api documentation for openVR and the python implementation of their methods
 * *2 hours* Coding of a basic program with lots of experimentation to understand the api
 * *1.5 hours* Adding a python file to calculate total hours spent on the project 
 * *0.5 hour* Getting pre-commit hook to work
 
-## 30 Sep 2020
+### 30 Sep 2020
 
 * *1.5 hour* Creating a publisher for Ros2 and moving the data receiver into it
 
-## 1 Oct 2020
+### 1 Oct 2020
 
 * *1 hour* Looking for ROS2 compatible robot to test
 * *2 hours* Improving the publisher to better handle inorder connection (see commit)
 
-## 3 Oct 2020
+### 3 Oct 2020
 
 * *0.5 hours* Compiling Library
 * *1 hour* Installing and understanding Ignition (Its stupid)
@@ -62,8 +62,15 @@
 
 ## Week 3
 
-## 8 Oct 2020
+### 8 Oct 2020
 
 * *2 hour* Using [dolly](https://github.com/chapulina/dolly) to understand how to use ignition
 
-## Total Hours = 22.5
+## Week 4
+
+### 13 Oct 2020
+
+* *2 hours* Weekly meeting and preparation for it
+* *3 hours* Fixing launch file and adding robot state and joint publisher and fixing models paths
+
+## Total Hours = 27.5
