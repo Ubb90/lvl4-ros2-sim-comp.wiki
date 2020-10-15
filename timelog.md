@@ -73,4 +73,8 @@
 * *2 hours* Weekly meeting and preparation for it
 * *3 hours* Fixing launch file and adding robot state and joint publisher and fixing models paths
 
-## Total Hours = 27.5
+### 15 Oct 2020
+
+* *1.5 hours* Updated model not found. Figuring out how to get JointStateController to modify not only Rviz but Ignition model. Tracked the issue to [Github](https://github.com/ignitionrobotics/ros_ign/pull/67) where implementing tf2messages is only present in the ROS1 branch and not the ROS2. Created an issue on [Github](https://github.com/ignitionrobotics/ros_ign/issues/116)
+
+## Total Hours = 29.0
