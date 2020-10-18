@@ -77,4 +77,9 @@
 
 * *1.5 hours* Updated model not found. Figuring out how to get JointStateController to modify not only Rviz but Ignition model. Tracked the issue to [Github](https://github.com/ignitionrobotics/ros_ign/pull/67) where implementing tf2messages is only present in the ROS1 branch and not the ROS2. Created an issue on [Github](https://github.com/ignitionrobotics/ros_ign/issues/116)
 
-## Total Hours = 29.0
+### 18 Oct 2020
+
+* *4 hours* Working on the pull request. Fixing the cherry picking problem. However it doesn't affect the arm movement in ignition.
+* *1.5 hour* Figuring out out to control joint using JointController from ignition or trying to get the JointStateController to do it automatically. No documentation makes life hard.
+
+## Total Hours = 34.5
