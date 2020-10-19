@@ -82,4 +82,11 @@
 * *4 hours* Working on the pull request. Fixing the cherry picking problem. However it doesn't affect the arm movement in ignition.
 * *1.5 hour* Figuring out out to control joint using JointController from ignition or trying to get the JointStateController to do it automatically. No documentation makes life hard.
 
-## Total Hours = 34.5
+## Week 5
+
+### 19 Oct 2020
+
+* *2 hours* Trying to get ignition to control joint position with [JointPositionController](https://ignitionrobotics.org/api/gazebo/4.0/classignition_1_1gazebo_1_1systems_1_1JointPositionController.html) or [JointPosition](https://ignitionrobotics.org/api/gazebo/4.0/classignition_1_1gazebo_1_1systems_1_1JointController.html). Using a custom publisher to try and publish data from the JointStatePublisher as hte automatic way does not work or is not ported yet. However JointPosition only work for force or velocity control. So using JointPositionController. However topic used for control involves a number that is not allowed by the ign bridge. 
+* *0.5 hour* Setting up presentation for meeting.
+
+## Total Hours = 37.0
