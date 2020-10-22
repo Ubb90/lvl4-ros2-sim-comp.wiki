@@ -96,5 +96,6 @@
 ### 21 Oct 2020
 
 * *0.5 hour* Find a way to ignore the bridge problem by publishing each joint state in ros and passing that to ignition. And then subscribing to this topic and republishing them on the correct topic. 
+* *1 hour* Updating the node and the ign_publisher to publish valid data. Spams of topic but it should works. Ignition is acting weird and not moving joint when asked.
 
-## Total Hours = 39.0
+## Total Hours = 40.0
