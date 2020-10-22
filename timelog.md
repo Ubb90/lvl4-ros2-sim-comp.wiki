@@ -88,5 +88,13 @@
 
 * *2 hours* Trying to get ignition to control joint position with [JointPositionController](https://ignitionrobotics.org/api/gazebo/4.0/classignition_1_1gazebo_1_1systems_1_1JointPositionController.html) or [JointPosition](https://ignitionrobotics.org/api/gazebo/4.0/classignition_1_1gazebo_1_1systems_1_1JointController.html). Using a custom publisher to try and publish data from the JointStatePublisher as hte automatic way does not work or is not ported yet. However JointPosition only work for force or velocity control. So using JointPositionController. However topic used for control involves a number that is not allowed by the ign bridge. 
 * *0.5 hour* Setting up presentation for meeting.
+  
+### 20 Oct 2020
 
-## Total Hours = 37.0
+* *1.5 hours* Creating an ignition node to subscribe to joint_states from the bridge and to publish it internally to each joint topic. However discovered a bug that the bridge stops working whenever a (JointStatePublisher is run)[https://github.com/ignitionrobotics/ros_ign/issues/118]
+
+### 21 Oct 2020
+
+* *0.5 hour* Find a way to ignore the bridge problem by publishing each joint state in ros and passing that to ignition. And then subscribing to this topic and republishing them on the correct topic. 
+
+## Total Hours = 39.0
