@@ -98,4 +98,8 @@
 * *0.5 hour* Find a way to ignore the bridge problem by publishing each joint state in ros and passing that to ignition. And then subscribing to this topic and republishing them on the correct topic. 
 * *1 hour* Updating the node and the ign_publisher to publish valid data. Spams of topic but it should works. Ignition is acting weird and not moving joint when asked.
 
-## Total Hours = 40.0
+### 25 Oct 2020
+
+* *2 hours* Fixing the ign pulisher so that values are posted and joint controlled.
+* *2 hour* Trying to figure out why the robot joint doesn't move as intended: In no gravity the robot alternate between 2 position for just one joint changed. Setting the velocity does not work and using force prevent movement
+## Total Hours = 44.0
