@@ -101,5 +101,16 @@
 ### 25 Oct 2020
 
 * *2 hours* Fixing the ign pulisher so that values are posted and joint controlled.
-* *2 hour* Trying to figure out why the robot joint doesn't move as intended: In no gravity the robot alternate between 2 position for just one joint changed. Setting the velocity does not work and using force prevent movement
-## Total Hours = 44.0
+* *2 hours* Trying to figure out why the robot joint doesn't move as intended: In no gravity the robot alternate between 2 position for just one joint changed. Setting the velocity does not work and using force prevent movement
+
+## Week 6
+
+## 31 Oct 2020
+
+* *0.5 hour* Reverting to Gazebo as Ignition is not working. Installing gazebo_ros2_control. And figuring out which branch to use as ros_control made [breaking changes](https://github.com/ros-simulation/gazebo_ros2_control/pull/34)
+* *0.5 hour* Reinstalling gazebo as it was not working.
+* *1 hour* Trying to figure out why running gazebo from the menu works but calling it from terminal fails.
+* *1 hour* Tracking the problem to sourcing VrController pkg.
+* *1 hour* Fixing the problem: Having to rebuild all packages as some packages were newer with a clean terminal (no sourced file). However vscode retains all of the variable from the terminal it was launch and opening a new terminal sources those old files. Also reordering the folder structure to comply with the standarts
+
+## Total Hours = 48.0
