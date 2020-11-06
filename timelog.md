@@ -105,12 +105,26 @@
 
 ## Week 6
 
-## 31 Oct 2020
+### 31 Oct 2020
 
 * *0.5 hour* Reverting to Gazebo as Ignition is not working. Installing gazebo_ros2_control. And figuring out which branch to use as ros_control made [breaking changes](https://github.com/ros-simulation/gazebo_ros2_control/pull/34)
 * *0.5 hour* Reinstalling gazebo as it was not working.
 * *1 hour* Trying to figure out why running gazebo from the menu works but calling it from terminal fails.
 * *1 hour* Tracking the problem to sourcing VrController pkg.
-* *1 hour* Fixing the problem: Having to rebuild all packages as some packages were newer with a clean terminal (no sourced file). However vscode retains all of the variable from the terminal it was launch and opening a new terminal sources those old files. Also reordering the folder structure to comply with the standarts
+* *1 hour* Fixing the problem: Having to rebuild all packages as some packages were newer with a clean terminal (no sourced file). However vscode retains all of the variable from the terminal it was launch and opening a new terminal sources those old files. Also reordering the folder structure to comply with the standards
 
-## Total Hours = 48.0
+## Week 7
+
+### 31 Oct 2020
+
+* *1.5 hour* Getting the arm to spawn inside gazebo.
+  
+### 5 Nov 2020
+
+* *1.5 hour* Figuring out out to register the controller: missing `ros__control` parameter in the config(yaml) file. However pid are not getting registered. Tracked problem to the `default_robot_HW` from `gazebo_ros_control`
+
+### 6 Nov 2020
+
+* *1.0 hour* `gazebo_ros_control` has been updated and fixed the problem(owner pushed changes). Arm can be controlled using a node based of the example. However problem with position getting extremely weird. (-12000) of position decreasing each time a call is issued.
+  
+## Total Hours = 52.0
