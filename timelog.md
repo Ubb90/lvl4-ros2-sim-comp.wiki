@@ -115,10 +115,10 @@
 
 ## Week 7
 
-### 31 Oct 2020
+### 2 Nov 2020
 
 * *1.5 hour* Getting the arm to spawn inside gazebo.
-  
+
 ### 5 Nov 2020
 
 * *1.5 hour* Figuring out out to register the controller: missing `ros__control` parameter in the config(yaml) file. However pid are not getting registered. Tracked problem to the `default_robot_HW` from `gazebo_ros_control`
