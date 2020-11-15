@@ -126,5 +126,26 @@
 ### 6 Nov 2020
 
 * *1.0 hour* `gazebo_ros_control` has been updated and fixed the problem(owner pushed changes). Arm can be controlled using a node based of the example. However problem with position getting extremely weird. (-12000) of position decreasing each time a call is issued.
+* 
+### 7 Nov 2020
+
+* *1.0 hour* Watching IROS video and finding relevant papers.
+* *0.5 hour* Installing `webots` and `webots_ros_pkg`
+* *1.0 hour* Installing `moveit2` and discovering that with `moveit2` it breaks `gazebo_ros_control` (the `moveit` pkg overwrite those of ros2control): FIXED by sourcing `local_setup.sh` instead of `setup.sh` as the latter was sourcing all file previously sourced too.
+* *0.5 hour* Adding more pkg to improve repo structure 
+
+## Week 8
+
+### 14 Nov 2020
+
+* *1.5 hours* Watching ROScon moveitWorld and discovering ros servo
+* *1.5 hours* Installing Moveit2 again with latest source. Problem with mongob as a package was added that required it. After multiple hour of compiling/trying to get it working i removed the package and hope to never need it.
+* *0.5 hour*  Compilling moveit2
+* *1.0 hour* Tracking why moveit fails : Reason having source ros-control.
+
+### 15 Nov 2020
+
+* *1.0 hour* Fixing the repo structure to have more logic in organisation
+* *2.0 hours* Fixing Gazebo simulation, Fixing Webots simulation to use UR10 
   
-## Total Hours = 52.0
+### Total Hours = 62.5
