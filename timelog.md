@@ -147,5 +147,8 @@
 
 * *1.0 hour* Fixing the repo structure to have more logic in organisation
 * *2.0 hours* Fixing Gazebo simulation, Fixing Webots simulation to use UR10 
+* *2.0 hours* Trying to get moveit to work on ur10 file. Needed to learn a bit of cmake to link packages.
+* *0.5 hour* Using a fake publisher to get it move. However i end up with 2 arm superimposed and a debug message saying im close to a singularity
+
   
-### Total Hours = 62.5
+### Total Hours = 65.0
