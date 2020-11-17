@@ -150,5 +150,5 @@
 * *2.0 hours* Trying to get moveit to work on ur10 file. Needed to learn a bit of cmake to link packages.
 * *0.5 hour* Using a fake publisher to get it move. However i end up with 2 arm superimposed and a debug message saying im close to a singularity
 
-  
+
 ### Total Hours = 65.0
