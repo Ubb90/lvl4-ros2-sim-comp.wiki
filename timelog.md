@@ -150,5 +150,17 @@
 * *2.0 hours* Trying to get moveit to work on ur10 file. Needed to learn a bit of cmake to link packages.
 * *0.5 hour* Using a fake publisher to get it move. However i end up with 2 arm superimposed and a debug message saying im close to a singularity
 
+## Week 12
 
-### Total Hours = 65.0
+### 8 Dec 2020
+
+* *2 hours* Getting OpenHMD to work with occulus rift: Only orientation support
+
+### 9 Dec 2020
+
+* *2.5 hours* Updating rviz and switching from the demo of moveit_servo to the demo of move_group that works while the other didn't
+* *2 hours* Tried to modify the move_group demo to work with ur10 but failed -> package called moveit_rviz. 
+* *1.5 hours* Updating webots_simple_arm to use panda instead. Urdf converted to proto file.  
+* *1 hours* Getting a controller for panda and working on getting it to respond to movement  
+
+### Total Hours = 74.0
