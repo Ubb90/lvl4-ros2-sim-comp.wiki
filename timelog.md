@@ -162,5 +162,8 @@
 * *2 hours* Tried to modify the move_group demo to work with ur10 but failed -> package called moveit_rviz. 
 * *1.5 hours* Updating webots_simple_arm to use panda instead. Urdf converted to proto file.  
 * *1 hours* Getting a controller for panda and working on getting it to respond to movement  
+### 10 Dec 2020
 
-### Total Hours = 74.0
+* *3.5 hours* Trying to get moveit to publish the joint trajectory so that it can be used by webots and others. Somehow managed to break the demo at the same time
+
+### Total Hours = 77.5
