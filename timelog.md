@@ -164,7 +164,7 @@
 * *1 hours* Getting a controller for panda and working on getting it to respond to movement  
 ### 10 Dec 2020
 
-* *3.5 hours* Trying to get moveit to publish the joint trajectory so that it can be used by webots and others. Somehow managed to break the demo at the same time
+* *3.5 hours* Trying to get moveit to publish the joint trajectory so that it can be used by webots and others.
 
 ### 11 Dec 2020
 
@@ -180,5 +180,11 @@
 
 ## Week 13
 
+### 14 Dec 2020
 
-### Total Hours = 85.0
+* *2 Hours* Working on gazebo to spawn the model. After multiple refactor and not a big idea of what change it spawns and model is visible but with loads of error related to missing model when the file exist and it can find other defined in the same way
+* *1 Hours* Fixing the stutter of webots when using the direct motor control. Caused by simulation in real-time switching to run solved the problem.
+* *2 Hours* Understanding moveit2 more and implementing a jointTrajectory follower from code using the moveit trajectory
+
+
+### Total Hours = 90.0
