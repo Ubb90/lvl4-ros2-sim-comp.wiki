@@ -166,4 +166,19 @@
 
 * *3.5 hours* Trying to get moveit to publish the joint trajectory so that it can be used by webots and others. Somehow managed to break the demo at the same time
 
-### Total Hours = 77.5
+### 11 Dec 2020
+
+* *0.5 hours* Recompiling moveit2 
+* *1.5 hours* Creating a listener to joint_states that updates the motor position in webots. Slight delay and possible problems as it does not listen to the joint trajectory. 
+* *1.5 hours* Trying to spawn panda in gazebo
+
+### 12 Dec 2020
+
+* *1 hours* Trying to get gazebo to spawn the model.
+* *2 hours* Trying to make the unityROS2 works -> Only compatible with dashing and not compatible with ros_control so not yet. 
+* *1 hour* Exploring alternatives but only compatible with ROS1
+
+## Week 13
+
+
+### Total Hours = 85.0
