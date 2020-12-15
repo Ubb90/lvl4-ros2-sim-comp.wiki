@@ -192,4 +192,4 @@
 * *0.5 hour* Updating the simple arm package to use the new control for gazebo -> Problem gazebo publishes joint states -> need to find how to disable it as it is causing problem
 
 
-### Total hours = 90.0
+### Total Hours = 94.5
