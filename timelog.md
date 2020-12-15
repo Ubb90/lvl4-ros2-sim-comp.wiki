@@ -182,9 +182,14 @@
 
 ### 14 Dec 2020
 
-* *2 Hours* Working on gazebo to spawn the model. After multiple refactor and not a big idea of what change it spawns and model is visible but with loads of error related to missing model when the file exist and it can find other defined in the same way
-* *1 Hours* Fixing the stutter of webots when using the direct motor control. Caused by simulation in real-time switching to run solved the problem.
-* *2 Hours* Understanding moveit2 more and implementing a jointTrajectory follower from code using the moveit trajectory
+* *2 hours* Working on gazebo to spawn the model. After multiple refactor and not a big idea of what change it spawns and model is visible but with loads of error related to missing model when the file exist and it can find other defined in the same way
+* *1 hours* Fixing the stutter of webots when using the direct motor control. Caused by simulation in real-time switching to run solved the problem.
+* *2 hours* Understanding moveit2 more and implementing a jointTrajectory follower from code using the moveit trajectory
+### 15 Dec 2020
+
+* *0.5 hour* Fixing the import of file in gazebo
+* *3.5 hours* Working on `gazebo_ros2_pkg` to make it work with the version of `ros2_control` available in moveit. Changes published to a fork in personal repo.
+* *0.5 hour* Updating the simple arm package to use the new control for gazebo -> Problem gazebo publishes joint states -> need to find how to disable it as it is causing problem
 
 
-### Total Hours = 90.0
+### Total hours = 90.0
