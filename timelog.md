@@ -190,6 +190,12 @@
 * *0.5 hour* Fixing the import of file in gazebo
 * *3.5 hours* Working on `gazebo_ros2_pkg` to make it work with the version of `ros2_control` available in moveit. Changes published to a fork in personal repo.
 * *0.5 hour* Updating the simple arm package to use the new control for gazebo -> Problem gazebo publishes joint states -> need to find how to disable it as it is causing problem
+### 16 Dec 2020
+
+* *2 hour* Developping a wrapper for the action server to remove duplicated code and make allow parameter.
+* *2 hour* Figuring out cmake and ament_cmake to build the library and link it
+* *1 hour* Trying to get gazebo to stop publishing joint states -> Remapping the gazebo controller does not help as the problem come from ros_control.
+* *0.5 hour* Testing the library with the webots packages
 
 
-### Total Hours = 94.5
+### Total Hours = 100.0
