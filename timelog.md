@@ -208,6 +208,6 @@
 * *1 hour* Figuring out how to disable the joint_state_publisher from ros_control. It can be done with either :
     - `ros service call /joint_state_controller/change_state lifecycle_msgs/srv/ChangeState "{transition: {id: 4}}" `
     - `ros2 lifecycle set /joint_state_controller deactivate`
+* *1.5 hour* Figuring out how to automatically update the action server if the parameter is changed. Fixing controller to change parameters. Need to find how to pass parameter without a node defined. 
 
-
-### Total Hours = 105.0
+### Total Hours = 106.5
