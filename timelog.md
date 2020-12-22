@@ -192,10 +192,18 @@
 * *0.5 hour* Updating the simple arm package to use the new control for gazebo -> Problem gazebo publishes joint states -> need to find how to disable it as it is causing problem
 ### 16 Dec 2020
 
-* *2 hour* Developping a wrapper for the action server to remove duplicated code and make allow parameter.
+* *2 hour* Developing a wrapper for the action server to remove duplicated code and make allow parameter.
 * *2 hour* Figuring out cmake and ament_cmake to build the library and link it
 * *1 hour* Trying to get gazebo to stop publishing joint states -> Remapping the gazebo controller does not help as the problem come from ros_control.
 * *0.5 hour* Testing the library with the webots packages
+### 17 Dec 2020
 
+* *1 hour* Writing the status report
+### 18 Dec 2020
 
-### Total Hours = 100.0
+* *1 hour* Installing/ Compiling Unreal Engine
+### 22 Dec 2020
+
+* *2 hour* Installing ros2 for unreal, Fixing rosbridge to work with ros-foxy but stuck because of an import error. but the module exist so waiting for official release until i come back to unreal
+
+### Total Hours = 104.0
