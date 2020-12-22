@@ -205,5 +205,9 @@
 ### 22 Dec 2020
 
 * *2 hour* Installing ros2 for unreal, Fixing rosbridge to work with ros-foxy but stuck because of an import error. but the module exist so waiting for official release until i come back to unreal
+* *1 hour* Figuring out how to disable the joint_state_publisher from ros_control. It can be done with either :
+    - `ros service call /joint_state_controller/change_state lifecycle_msgs/srv/ChangeState "{transition: {id: 4}}" `
+    - `ros2 lifecycle set /joint_state_controller deactivate`
 
-### Total Hours = 104.0
+
+### Total Hours = 105.0
