@@ -206,8 +206,13 @@
 
 * *2 hour* Installing ros2 for unreal, Fixing rosbridge to work with ros-foxy but stuck because of an import error. but the module exist so waiting for official release until i come back to unreal
 * *1 hour* Figuring out how to disable the joint_state_publisher from ros_control. It can be done with either :
-    - `ros service call /joint_state_controller/change_state lifecycle_msgs/srv/ChangeState "{transition: {id: 4}}" `
+    - `ros2 service call /joint_state_controller/change_state lifecycle_msgs/srv/ChangeState "{transition: {id: 4}}" `
     - `ros2 lifecycle set /joint_state_controller deactivate`
 * *1.5 hour* Figuring out how to automatically update the action server if the parameter is changed. Fixing controller to change parameters. Need to find how to pass parameter without a node defined. 
+### 23 Dec 2020
 
-### Total Hours = 106.5
+* *1 hour* Disabling JointState publisher by creting a node to subscribe to a the service. Handled parameter for the action server
+* *1 hour* Updating Ignition package and check if push have been made to implement control but no implementation exist
+* *1 hour* Fixing controller -> Some success arm moves but position do not corresponds to control -> Probably related to wrong PID config. Controll achieved by listening to joint states without the need for a control server
+
+### Total Hours = 109.5
