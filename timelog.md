@@ -202,6 +202,9 @@
 ### 18 Dec 2020
 
 * *1 hour* Installing/ Compiling Unreal Engine
+
+## Week 14
+
 ### 22 Dec 2020
 
 * *2 hour* Installing ros2 for unreal, Fixing rosbridge to work with ros-foxy but stuck because of an import error. but the module exist so waiting for official release until i come back to unreal
@@ -215,4 +218,13 @@
 * *1 hour* Updating Ignition package and check if push have been made to implement control but no implementation exist
 * *1 hour* Fixing controller -> Some success arm moves but position do not corresponds to control -> Probably related to wrong PID config. Controll achieved by listening to joint states without the need for a control server
 
-### Total Hours = 109.5
+## Week 15
+
+### 26 Dec 2020
+
+* *3 hour* Implementing a pyside graph to show resource usage of selected process
+### 23 Dec 2020
+
+* *3.5 hour* Continuation of previous day 
+
+### Total Hours = 116.0
