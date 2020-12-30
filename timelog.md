@@ -218,13 +218,22 @@
 * *1 hour* Updating Ignition package and check if push have been made to implement control but no implementation exist
 * *1 hour* Fixing controller -> Some success arm moves but position do not corresponds to control -> Probably related to wrong PID config. Controll achieved by listening to joint states without the need for a control server
 
-## Week 15
-
 ### 26 Dec 2020
 
 * *3 hour* Implementing a pyside graph to show resource usage of selected process
-### 23 Dec 2020
+### 27 Dec 2020
 
 * *3.5 hour* Continuation of previous day 
 
-### Total Hours = 116.0
+## Week 15
+### 28 Dec 2020
+
+* *2 hour* Added Dumping all of the process cpu/ram in csv file. Added the option to start with a list of process selected. Must think about switching to an headless version of the app.
+* *1 hour* Getting Ros to work on multiple machine
+### 29 Dec 2020
+
+* *1.5 hour* Setting up ros 2 on windows and compiling the project there -> trouble because colcon wants a visual studio command prompt to build c++ and even then can't find some packages -> Resolved by only building simple arm which is just python. Also problem launching ros because the python path is hardcoded and even once changed still had problem until i restarted the computer.
+* *1 hour* Improving the vr publisher to publish each device on a topic. Topic discovery work out of the box so topic can be listened to on other machine withouth any problem.
+  
+  
+### Total Hours = 121.5
