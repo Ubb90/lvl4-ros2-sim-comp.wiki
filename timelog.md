@@ -235,5 +235,11 @@
 * *1.5 hour* Setting up ros 2 on windows and compiling the project there -> trouble because colcon wants a visual studio command prompt to build c++ and even then can't find some packages -> Resolved by only building simple arm which is just python. Also problem launching ros because the python path is hardcoded and even once changed still had problem until i restarted the computer.
 * *1 hour* Improving the vr publisher to publish each device on a topic. Topic discovery work out of the box so topic can be listened to on other machine withouth any problem.
   
+## Week 16
+### 5 Jan 2021
+
+* *1.5 hour* Setting up ros on second windows computer. Same problem as before.
+* *1 hour* Installing oculus software on second machine. Done in the background.
+* *3 hour* Fixing moveit controller to work with a subscription to the Vr controller hand topic. Fixing some offset and the directions since the axis where not the same
   
-### Total Hours = 121.5
+### Total Hours = 127.0
