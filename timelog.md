@@ -240,6 +240,20 @@
 
 * *1.5 hour* Setting up ros on second windows computer. Same problem as before.
 * *1 hour* Installing oculus software on second machine. Done in the background.
-* *3 hour* Fixing moveit controller to work with a subscription to the Vr controller hand topic. Fixing some offset and the directions since the axis where not the same
+* *3.5 hour* Fixing moveit controller to work with a subscription to the Vr controller hand topic. Fixing some offset and the directions since the axis where not the same
   
-### Total Hours = 127.0
+### 7 Jan 2021
+
+* *2 hour* Fixing gpu and hardware acceleration problem after update.
+
+### 9 Jan 2021
+
+* *2 hour* Adding a No gui version of the simulation recorder and converted it to a ros package
+* *1.5 hour* Working on a spawner to launch all launch files and automatically close it once the process is done
+
+### 10 Jan 2021
+
+* *3.5 hour* Completing the spawner to close after a message is displayed <- Could be refactore into a class but work as it is
+* 
+
+### Total Hours = 136.5
