@@ -253,7 +253,11 @@
 
 ### 10 Jan 2021
 
-* *3.5 hour* Completing the spawner to close after a message is displayed <- Could be refactore into a class but work as it is
-* 
+* *3.5 hour* Completing the spawner to close after a message is displayed <- Could be refactor into a class but work as it is
+* *1.5 hour* Working on getting the monitor to dump the value after the spawner closes it
 
-### Total Hours = 136.5
+## Week 17
+
+* *1.5 hour* Successfully dumping value thx to https://stackoverflow.com/a/40281422
+* *1 hour* Fixing graph to add missing colormap and add label reordering
+### Total Hours = 140.5
