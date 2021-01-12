@@ -260,4 +260,5 @@
 
 * *1.5 hour* Successfully dumping value thx to https://stackoverflow.com/a/40281422
 * *1 hour* Fixing graph to add missing colormap and add label reordering
-### Total Hours = 140.5
+* *1.5 hour* Refactoring the run recording as a ros node
+### Total Hours = 142.0
