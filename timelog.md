@@ -258,7 +258,14 @@
 
 ## Week 17
 
+### 12 Jan 2021
+
 * *1.5 hour* Successfully dumping value thx to https://stackoverflow.com/a/40281422
 * *1 hour* Fixing graph to add missing colormap and add label reordering
 * *1.5 hour* Refactoring the run recording as a ros node
-### Total Hours = 142.0
+
+### 13 Jan 2021
+
+* *2 hours* Porting Xavier Weiss' code at: https://github.com/DEUCE1957/Automatic-Waste-Sorting to ros2 
+
+### Total Hours = 144.0
