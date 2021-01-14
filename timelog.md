@@ -268,4 +268,9 @@
 
 * *2 hours* Porting Xavier Weiss' code at: https://github.com/DEUCE1957/Automatic-Waste-Sorting to ros2 
 
-### Total Hours = 144.0
+### 14 Jan 2021
+
+* *2.5 hours* Figuring out how to spawn object in webots 
+* *1 hours* Fix spawning in gazebo 
+
+### Total Hours = 147.5
