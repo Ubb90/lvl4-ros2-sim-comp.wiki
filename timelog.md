@@ -275,6 +275,6 @@
 
 ### 15 Jan 2021
 
-* *1.0 hours* Multiple moveit controller
+* *1.5 hours* Multiple moveit controller
 
-### Total Hours = 148.5
+### Total Hours = 149.0
