@@ -273,4 +273,8 @@
 * *2.5 hours* Figuring out how to spawn object in webots 
 * *1 hours* Fix spawning in gazebo 
 
-### Total Hours = 147.5
+### 15 Jan 2021
+
+* *1.0 hours* Multiple moveit controller
+
+### Total Hours = 148.5
