@@ -275,11 +275,12 @@
 
 ### 15 Jan 2021
 
-* *1.5 hours* Multiple moveit controller
+* *1.5 hours* WIP : Multiple moveit controller
 
 ### 16 Jan 2021
 
 * *3 hours* Fixed moveit hand group not working-> https://github.com/erdalpekel/panda_simulation/issues/20#issuecomment-691627697  
-    Updated fake joint to handle multiple node name  
+    Updated fake joint to handle multiple node name 
+* *1 hour* Fixing gazebo simulation, moving some executable to a new package. Fixed webots simulation hanging
 
-### Total Hours = 152.0
+### Total Hours = 153.0
