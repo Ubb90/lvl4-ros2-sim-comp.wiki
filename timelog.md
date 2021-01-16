@@ -277,4 +277,9 @@
 
 * *1.5 hours* Multiple moveit controller
 
-### Total Hours = 149.0
+### 16 Jan 2021
+
+* *3 hours* Fixed moveit hand group not working-> https://github.com/erdalpekel/panda_simulation/issues/20#issuecomment-691627697  
+    Updated fake joint to handle multiple node name  
+
+### Total Hours = 152.0
