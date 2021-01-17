@@ -283,4 +283,9 @@
     Updated fake joint to handle multiple node name 
 * *1 hour* Fixing gazebo simulation, moving some executable to a new package. Fixed webots simulation hanging
 
-### Total Hours = 153.0
+### 17 Jan 2021
+
+* *2 hours* Added a way to get the cube position from everywhere using a service
+* *2 hours* WIP adding collision object in rviz from the spawned object. Need to adjust height for the table. Need to adjust spawning area for cube
+
+### Total Hours = 157.0
