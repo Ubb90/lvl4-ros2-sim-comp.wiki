@@ -260,6 +260,7 @@
 
 ### 12 Jan 2021
 
+* *1.5 hours* Weekly call
 * *1.5 hour* Successfully dumping value thx to https://stackoverflow.com/a/40281422
 * *1 hour* Fixing graph to add missing colormap and add label reordering
 * *1.5 hour* Refactoring the run recording as a ros node
@@ -288,4 +289,12 @@
 * *2 hours* Added a way to get the cube position from everywhere using a service
 * *2 hours* WIP adding collision object in rviz from the spawned object. Need to adjust height for the table. Need to adjust spawning area for cube
 
-### Total Hours = 157.0
+## Week 18
+
+### 19 Jan 2021
+
+* *2 hours* Weekly call
+* *2 hours* Finding out how to add get pose from gazebo -> loading a new plugin
+* *2 hours* Updating moveit controller to get the pose from the service: Using template to avoid code duplication but problem due to compiler not liking that one of the instance of the template do not have the variable has a member of the class
+
+### Total Hours = 164.5
