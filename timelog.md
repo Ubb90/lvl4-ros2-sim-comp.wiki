@@ -297,4 +297,11 @@
 * *2 hours* Finding out how to add get pose from gazebo -> loading a new plugin
 * *2 hours* Updating moveit controller to get the pose from the service: Using template to avoid code duplication but problem due to compiler not liking that one of the instance of the template do not have the variable has a member of the class
 
-### Total Hours = 164.5
+### 20 Jan 2021
+
+* *1 hour* Debugging moveit controller template
+### 20 Jan 2021
+
+* *2 hour* Debugging moveit controller template. problem was due to wrong variable type <- Discovered by switching to function overload. 
+
+### Total Hours = 167.5
