@@ -294,7 +294,7 @@
 ### 19 Jan 2021
 
 * *2 hours* Weekly call
-* *2 hours* Finding out how to add get pose from gazebo -> loading a new plugin
+* *2 hours* Finding out how to add get pose from gazebo -> loading a new plugin -> must be child of world called libgazebo_ros_state
 * *2 hours* Updating moveit controller to get the pose from the service: Using template to avoid code duplication but problem due to compiler not liking that one of the instance of the template do not have the variable has a member of the class
 
 ### 20 Jan 2021
@@ -303,5 +303,16 @@
 ### 20 Jan 2021
 
 * *2 hour* Debugging moveit controller template. problem was due to wrong variable type <- Discovered by switching to function overload. 
+* *0.5 hour* Removing panda and ground model from list. fixing location
+## Week 19
 
-### Total Hours = 167.5
+### 26 Jan 2021
+
+* *2 hours* Updating webots spawner to make it compatible with the moveit_controller aka service matching those of gazebo
+
+### 27 Jan 2021
+
+* *3 hours* Refactoring moveit_controller to have a node to handle collision for real time update.
+
+
+### Total Hours = 173.0
