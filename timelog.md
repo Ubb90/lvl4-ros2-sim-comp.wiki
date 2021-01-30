@@ -312,7 +312,14 @@
 
 ### 27 Jan 2021
 
-* *3 hours* Refactoring moveit_controller to have a node to handle collision for real time update.
+* *2 hours* Refactoring moveit_controller to have a node to handle collision for real time update.
+* *1 hours* Adding a publisher for the pose of the objective cube.
 
+### 30 Jan 2021
 
-### Total Hours = 173.0
+* *1 hours* Removing publisher as the planning scene already give the information
+* *1 hours* Fixing rviz collision as objects where added instead of being moved -> cause by variable not being cleared after each loop. Discovering that the move always fail due to robot being rotated by 180 degree so alway collide.
+* *1 hours* Fixing wrong rotation
+* *2.5 hours* Setting up pick and place
+
+### Total Hours = 178.5
