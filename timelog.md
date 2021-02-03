@@ -333,5 +333,6 @@
 * *1 hours* WIP using parameters set the publishing on or off. 
 ### 3 Feb 2021
 * *1.5 hours* Trying async parameter call but it is still blocking. Switching to a a publisher/subscriber method  
+* *1.5 hours* fixing run recording to use new parameters, updating pick and place to print error if not at the right location
 
-### Total Hours = 186.5
+### Total Hours = 188.0
