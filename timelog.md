@@ -312,7 +312,7 @@
 
 ### 27 Jan 2021
 
-* *2 hours* Refactoring moveit_controller to have a node to handle collision for real time update.
+* *2 hours* Refactoring moveit_controller to have a node to handle collision for real time update aka splitting into 2 separate files.
 * *1 hours* Adding a publisher for the pose of the objective cube.
 
 ### 30 Jan 2021
@@ -320,6 +320,18 @@
 * *1 hours* Removing publisher as the planning scene already give the information
 * *1 hours* Fixing rviz collision as objects where added instead of being moved -> cause by variable not being cleared after each loop. Discovering that the move always fail due to robot being rotated by 180 degree so alway collide.
 * *1 hours* Fixing wrong rotation
-* *2.5 hours* Setting up pick and place
+* *2.5 hours* Setting up pick and place. Couldn't use the ros1 approach as the move, pick, place function have yet to be implemented
 
-### Total Hours = 178.5
+### 31 Jan 2021
+* *1 hours* Fixing the collision to stop node creation spamming and cleaned up old files
+
+## Week 20
+
+### 2 Feb 2021
+
+* *4.5 hours* Trying to get the gripper to close without colliding with itself. Solved by removing the cube from the map and adding it once it's been let go
+* *1 hours* WIP using parameters set the publishing on or off. 
+### 3 Feb 2021
+* *1.5 hours* Trying async parameter call but it is still blocking. Switching to a a publisher/subscriber method  
+
+### Total Hours = 186.5
