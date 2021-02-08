@@ -362,5 +362,6 @@
 
 * *3 hours* Fixing gripper closing yet again by adding sleep to make sure the object is removed. Fixing rviz path crashing due to move_group->move actually redoing a path. switching to exectute. 
 * *1 hours* Fixing run recording to use a certain number of iteration. Adding a timeout in case of failure
+* *1 hours* Updating for gazebo
 
-### Total Hours = 203.0
+### Total Hours = 204.0
