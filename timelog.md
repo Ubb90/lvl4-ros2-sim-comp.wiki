@@ -30,7 +30,6 @@
 * *0.5 hour* Looking at ways to get position data from vr.
 * *0.5 hour* Installing [`PyOpenVR`](https://github.com/cmbruns/pyopenvr)
 
-## Week 2
 
 ### 28 Sep 2020
 
@@ -43,6 +42,7 @@
 * *1.5 hours* Adding a python file to calculate total hours spent on the project 
 * *0.5 hour* Getting pre-commit hook to work
 
+## Week 2
 ### 30 Sep 2020
 
 * *1.5 hour* Creating a publisher for Ros2 and moving the data receiver into it
@@ -58,9 +58,11 @@
 * *1 hour* Installing and understanding Ignition (Its stupid)
 * *1 hour* Understanding and setting up MoveIt 2 (Not done. No documentation for moveit2)
 * *1 hour* Trying to get rviz model to show in Gazebo or Ignition
-
-
 ## Week 3
+
+### 6 Oct 2020
+* *1 hours* Weekly meeting 
+
 
 ### 8 Oct 2020
 
@@ -72,6 +74,7 @@
 
 * *2 hours* Weekly meeting and preparation for it
 * *3 hours* Fixing launch file and adding robot state and joint publisher and fixing models paths
+* *1 hours* Weekly meeting 
 
 ### 15 Oct 2020
 
@@ -92,6 +95,7 @@
 ### 20 Oct 2020
 
 * *1.5 hours* Creating an ignition node to subscribe to joint_states from the bridge and to publish it internally to each joint topic. However discovered a bug that the bridge stops working whenever a (JointStatePublisher is run)[https://github.com/ignitionrobotics/ros_ign/issues/118]
+* *1 hours* Weekly meeting 
 
 ### 21 Oct 2020
 
@@ -104,6 +108,10 @@
 * *2 hours* Trying to figure out why the robot joint doesn't move as intended: In no gravity the robot alternate between 2 position for just one joint changed. Setting the velocity does not work and using force prevent movement
 
 ## Week 6
+
+### 27 Oct 2020
+
+* *1 hours* Weekly meeting 
 
 ### 31 Oct 2020
 
@@ -118,6 +126,9 @@
 ### 2 Nov 2020
 
 * *1.5 hour* Getting the arm to spawn inside gazebo.
+### 3 Nov 2020
+
+* *1 hours* Weekly meeting 
 
 ### 5 Nov 2020
 
@@ -135,6 +146,10 @@
 * *0.5 hour* Adding more pkg to improve repo structure 
 
 ## Week 8
+
+### 10 Nov 2020
+
+* *1 hours* Weekly meeting 
 
 ### 14 Nov 2020
 
@@ -236,8 +251,10 @@
 * *1 hour* Improving the vr publisher to publish each device on a topic. Topic discovery work out of the box so topic can be listened to on other machine withouth any problem.
   
 ## Week 16
+
 ### 5 Jan 2021
 
+* *1 hours* Weekly meeting 
 * *1.5 hour* Setting up ros on second windows computer. Same problem as before.
 * *1 hour* Installing oculus software on second machine. Done in the background.
 * *3.5 hour* Fixing moveit controller to work with a subscription to the Vr controller hand topic. Fixing some offset and the directions since the axis where not the same
@@ -264,6 +281,7 @@
 * *1.5 hour* Successfully dumping value thx to https://stackoverflow.com/a/40281422
 * *1 hour* Fixing graph to add missing colormap and add label reordering
 * *1.5 hour* Refactoring the run recording as a ros node
+* *1 hours* Weekly meeting 
 
 ### 13 Jan 2021
 
@@ -296,6 +314,7 @@
 * *2 hours* Weekly call
 * *2 hours* Finding out how to add get pose from gazebo -> loading a new plugin -> must be child of world called libgazebo_ros_state
 * *2 hours* Updating moveit controller to get the pose from the service: Using template to avoid code duplication but problem due to compiler not liking that one of the instance of the template do not have the variable has a member of the class
+* *1 hours* Weekly meeting 
 
 ### 20 Jan 2021
 
@@ -308,6 +327,7 @@
 
 ### 26 Jan 2021
 
+* *1 hours* Weekly meeting 
 * *2 hours* Updating webots spawner to make it compatible with the moveit_controller aka service matching those of gazebo
 
 ### 27 Jan 2021
@@ -323,16 +343,24 @@
 * *2.5 hours* Setting up pick and place. Couldn't use the ros1 approach as the move, pick, place function have yet to be implemented
 
 ### 31 Jan 2021
+
 * *1 hours* Fixing the collision to stop node creation spamming and cleaned up old files
 
 ## Week 20
 
 ### 2 Feb 2021
 
+* *1 hours* Weekly meeting 
 * *4.5 hours* Trying to get the gripper to close without colliding with itself. Solved by removing the cube from the map and adding it once it's been let go
 * *1 hours* WIP using parameters set the publishing on or off. 
 ### 3 Feb 2021
+
 * *1.5 hours* Trying async parameter call but it is still blocking. Switching to a a publisher/subscriber method  
 * *1.5 hours* fixing run recording to use new parameters, updating pick and place to print error if not at the right location
+## Week 21
+### 3 Feb 2021
 
-### Total Hours = 188.0
+* *3 hours* Fixing gripper closing yet again by adding sleep to make sure the object is removed. Fixing rviz path crashing due to move_group->move actually redoing a path. switching to exectute. 
+* *1 hours* Fixing run recording to use a certain number of iteration. Adding a timeout in case of failure
+
+### Total Hours = 203.0
