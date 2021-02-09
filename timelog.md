@@ -360,8 +360,14 @@
 ## Week 21
 ### 3 Feb 2021
 
-* *3 hours* Fixing gripper closing yet again by adding sleep to make sure the object is removed. Fixing rviz path crashing due to move_group->move actually redoing a path. switching to exectute. 
+* *3 hours* Fixing gripper closing yet again by adding sleep to make sure the object is removed. Fixing rviz path crashing due to move_group->move actually redoing a path. switching to execute. 
 * *1 hours* Fixing run recording to use a certain number of iteration. Adding a timeout in case of failure
 * *1 hours* Updating for gazebo
 
-### Total Hours = 204.0
+### 4 Feb 2021
+* *1 hour* Weekly meeting
+* *0.5 hour* Figuring out why gazebo hand controller do not work -> no controller but no clue how to add more.
+* *2 hour* Trying new version of gazebo_ros2_control because apparently is now integrating moveit and gazebo -> header not found even after clean install from moveit -> Reverting to previous working version as even new version of moveit do not work with my current setup.
+* *0.5 hour* Figuring out the moveit_controller must be switched to hand_arm move group as this is what the controller is expecting or having two action server monitering each a move group
+
+### Total Hours = 208.0
