@@ -404,4 +404,4 @@
 
 - _2 hour_ Fixing velocity and added button handling
 
-##### Total Hours = 216.5
+### Total Hours = 216.5
