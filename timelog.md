@@ -50,7 +50,7 @@
 ### 1 Oct 2020
 
 - _1 hour_ Looking for ROS2 compatible robot to test
-- _2 hours_ Improving the publisher to better handle inorder connection (see commit)
+- _2 hours_ Improving the publisher to better handle different order of controllers (see commit)
 
 ### 3 Oct 2020
 
@@ -105,7 +105,7 @@
 
 ### 25 Oct 2020
 
-- _2 hours_ Fixing the ign pulisher so that values are posted and joint controlled.
+- _2 hours_ Fixing the ign publisher so that values are posted and joint controlled.
 - _2 hours_ Trying to figure out why the robot joint doesn't move as intended: In no gravity the robot alternate between 2 position for just one joint changed. Setting the velocity does not work and using force prevent movement
 
 ## Week 6
@@ -157,12 +157,12 @@
 
 - _1.5 hours_ Watching ROScon moveitWorld and discovering ros servo
 - _1.5 hours_ Installing Moveit2 again with latest source. Problem with mongob as a package was added that required it. After multiple hour of compiling/trying to get it working i removed the package and hope to never need it.
-- _0.5 hour_ Compilling moveit2
+- _0.5 hour_ Compiling moveit2
 - _1.0 hour_ Tracking why moveit fails : Reason having source ros-control.
 
 ### 15 Nov 2020
 
-- _1.0 hour_ Fixing the repo structure to have more logic in organisation
+- _1.0 hour_ Fixing the repo structure to have more logic in organization
 - _2.0 hours_ Fixing Gazebo simulation, Fixing Webots simulation to use UR10
 - _2.0 hours_ Trying to get moveit to work on ur10 file. Needed to learn a bit of cmake to link packages.
 - _0.5 hour_ Using a fake publisher to get it move. However i end up with 2 arm superimposed and a debug message saying im close to a singularity
@@ -171,7 +171,7 @@
 
 ### 8 Dec 2020
 
-- _2 hours_ Getting OpenHMD to work with occulus rift: Only orientation support
+- _2 hours_ Getting OpenHMD to work with oculus rift: Only orientation support
 
 ### 9 Dec 2020
 
@@ -237,9 +237,9 @@
 
 ### 23 Dec 2020
 
-- _1 hour_ Disabling JointState publisher by creting a node to subscribe to a the service. Handled parameter for the action server
+- _1 hour_ Disabling JointState publisher by creating a node to subscribe to a the service. Handled parameter for the action server
 - _1 hour_ Updating Ignition package and check if push have been made to implement control but no implementation exist
-- _1 hour_ Fixing controller -> Some success arm moves but position do not corresponds to control -> Probably related to wrong PID config. Controll achieved by listening to joint states without the need for a control server
+- _1 hour_ Fixing controller -> Some success arm moves but position do not corresponds to control -> Probably related to wrong PID config. Control achieved by listening to joint states without the need for a control server
 
 ### 26 Dec 2020
 
@@ -404,6 +404,6 @@
 
 - _2 hour_ Fixing velocity and added button handling
 - _2 hour_ Discovering moveit_servo now has pose control-> Rebuild moveit and making it work with current setup
-- _1 hour_ Exploring reason why gazebo fail. Both conroller somehow receive the trajectory whichlead to error. movement crash when message "Goal was rejected by server appears"
+- _1 hour_ Exploring reason why gazebo fail. Both controller somehow receive the trajectory which lead to error. movement crash when message "Goal was rejected by server" appears which is cause by my custom action server.
 
-##### Total Hours = 219.5
+###### Total Hours = 219.5
