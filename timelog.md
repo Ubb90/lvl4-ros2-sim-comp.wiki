@@ -402,6 +402,6 @@
 
 ### 20 Feb 2021
 
-- _1 hour_ Fixing velocity and added button handling
+- _2 hour_ Fixing velocity and added button handling
 
-#### Total Hours = 01.5
+##### Total Hours = 216.5
