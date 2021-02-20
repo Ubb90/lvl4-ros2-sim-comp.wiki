@@ -403,5 +403,6 @@
 ### 20 Feb 2021
 
 - _2 hour_ Fixing velocity and added button handling
+- _2 hour_ Discovering moveit_servo now has pose control-> Rebuild moveit and making it work with current setup
 
-### Total Hours = 216.5
+#### Total Hours = 218.5
