@@ -13,7 +13,7 @@ with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "timelog.md")
             count+= float(search.group(0)[1:])
         search = RE_F.search(line)
         if search is not None:
-            f.seek(-len(search.group(0)), 1)
+            f.seek(-len(search.group(0)), 2)
             strt = f"## Total Hours = {count}\n"
             f.write(str.encode(strt))
 
