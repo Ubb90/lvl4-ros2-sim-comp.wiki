@@ -404,5 +404,6 @@
 
 - _2 hour_ Fixing velocity and added button handling
 - _2 hour_ Discovering moveit_servo now has pose control-> Rebuild moveit and making it work with current setup
+- _1 hour_ Exploring reason why gazebo fail. Both conroller somehow receive the trajectory whichlead to error. movement crash when message "Goal was rejected by server appears"
 
-#### Total Hours = 218.5
+##### Total Hours = 219.5
