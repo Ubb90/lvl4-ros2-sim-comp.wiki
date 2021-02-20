@@ -398,7 +398,7 @@
 
 ### 19 Feb 2020
 
-- _3 hour_ Adding velocity to the vr_publish node to comply with moveit servo
+- _3 hour_ Adding velocity to the vr_publish node to comply with moveit servo.
 
 ### 20 Feb 2021
 
