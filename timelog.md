@@ -406,4 +406,9 @@
 - _2 hour_ Discovering moveit_servo now has pose control-> Rebuild moveit and making it work with current setup
 - _1 hour_ Exploring reason why gazebo fail. Both controller somehow receive the trajectory which lead to error. movement crash when message "Goal was rejected by server" appears which is cause by my custom action server.
 
-## Total Hours = 219.5
+### 21 Feb 2020
+
+- _2 hour_  Tracking yesterday error. Turns out that the value of use_spawn_obj parameter was not used ( because i was checking if it was defined and not the value) which lead to multiple instance of controller running at the same time. Also spawning multiple action server with different topic only work because they have the same node name.
+- _1 hour_ WIP on fixing gazebo movement crashing after lifting.
+  
+## Total Hours = 222.5
