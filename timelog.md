@@ -414,5 +414,11 @@
 ### 22 Feb 2020
 
 - _2 hour_  Still tracking gazebo movement crashing. I believe its due to referencing the action server of the hand that crashed when asked to open the hand.
-  
-## Total Hours = 224.5
+
+### 23 Feb 2020
+
+- _2 hour_  Weekly meeting
+- _5 hour_ Still tracking the gazebo movement crashing. After implementing debugging (Mention in dissertation), the problem comes from moveit. Investigating more, it tries to reference a null pointer. Analyse with valgrind shows a lot of problems in moveit.
+- _2 hour_  Implementing pose tracking from moveit to own repo -> problem with colcon not finding a package
+
+## Total Hours = 233.5
