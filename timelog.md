@@ -421,4 +421,10 @@
 - _5 hour_ Still tracking the gazebo movement crashing. After implementing debugging (Mention in dissertation), the problem comes from moveit. Investigating more, it tries to reference a null pointer. Analyse with valgrind shows a lot of problems in moveit.
 - _2 hour_  Implementing pose tracking from moveit to own repo -> problem with colcon not finding a package
 
-## Total Hours = 233.5
+### 24 Feb 2020
+
+- _1.5 hour_  Trying to solve moveit_servo import inside vr controller. Gave up and moved the vr controller to the moveie_servo folder. I think they messed up the export libraries ?
+- _0.5 hour_ Putting the file inside moveit_controller and symlinking inside the repo.
+- _0.5 hour_ Testing vr controller with the occulus. Works much better. The experience is almost smooth.
+
+## Total Hours = 236.0
