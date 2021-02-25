@@ -427,4 +427,8 @@
 - _0.5 hour_ Putting the file inside moveit_controller and symlinking inside the repo.
 - _0.5 hour_ Testing vr controller with the occulus. Works much better. The experience is almost smooth.
 
-## Total Hours = 236.0
+### 25 Feb 2020
+
+- _3 hour_ Playing with moveit servo. Using panda.launch works as it is pure servo control from joint states. Trajectory does not work because goal keep getting rejected by server (May have to do with the fact that different urdf are used). Position of the hand is based of center of the rift playground. Unable to get any kind of rotation although it should work.
+
+### Total Hours = 239.0
