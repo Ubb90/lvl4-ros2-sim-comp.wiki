@@ -396,6 +396,8 @@
 - _0.5 hour_ Fixing hand closing in gazebo by creating a second action server
 - _0.5 hour_ Struggling to figure out the height difference between rviz and gazebo
 
+## Week 22
+
 ### 19 Feb 2020
 
 - _3 hour_ Adding velocity to the vr_publish node to comply with moveit servo.
@@ -410,7 +412,9 @@
 
 - _2 hour_  Tracking yesterday error. Turns out that the value of use_spawn_obj parameter was not used ( because i was checking if it was defined and not the value) which lead to multiple instance of controller running at the same time. Also spawning multiple action server with different topic only work because they have the same node name.
 - _1 hour_ WIP on fixing gazebo movement crashing after lifting.
-  
+
+## Week 23
+
 ### 22 Feb 2020
 
 - _2 hour_  Still tracking gazebo movement crashing. I believe its due to referencing the action server of the hand that crashed when asked to open the hand.
@@ -430,5 +434,10 @@
 ### 25 Feb 2020
 
 - _3 hour_ Playing with moveit servo. Using panda.launch works as it is pure servo control from joint states. Trajectory does not work because goal keep getting rejected by server (May have to do with the fact that different urdf are used). Position of the hand is based of center of the rift playground. Unable to get any kind of rotation although it should work.
+  
+### 26 Feb 2020
 
-### Total Hours = 239.0
+- _2 hour_  Fixed gazebo crashing midway. Problem was caused by the async call return value. So now i have a sync call in a separate thread.
+- _2 hour_  WIP fixing hand opening. Opening, closing and reopening the hand at the start so that the gripper is in the right place. However during movement the gripper moves slightly to the right.
+
+### Total Hours = 243.0
