@@ -439,5 +439,10 @@
 
 - _2 hour_  Fixed gazebo crashing midway. Problem was caused by the async call return value. So now i have a sync call in a separate thread.
 - _2 hour_  WIP fixing hand opening. Opening, closing and reopening the hand at the start so that the gripper is in the right place. However during movement the gripper moves slightly to the right.
+- _1 hour_  Fixing webots run by forcing controller to connect to the right robot-< that was what causing the timeout error.
 
-### Total Hours = 243.0
+### 27 Feb 2020
+
+- _2 hour_  Fixing grapher to add smoothing. Recording demo in webots and gazebot. 
+
+### Total Hours = 246.0
