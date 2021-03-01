@@ -398,7 +398,7 @@
 
 ## Week 22
 
-### 19 Feb 2020
+### 19 Feb 2021
 
 - _3 hour_ Adding velocity to the vr_publish node to comply with moveit servo.
 
@@ -408,41 +408,46 @@
 - _2 hour_ Discovering moveit_servo now has pose control-> Rebuild moveit and making it work with current setup
 - _1 hour_ Exploring reason why gazebo fail. Both controller somehow receive the trajectory which lead to error. movement crash when message "Goal was rejected by server" appears which is cause by my custom action server.
 
-### 21 Feb 2020
+### 21 Feb 2021
 
 - _2 hour_  Tracking yesterday error. Turns out that the value of use_spawn_obj parameter was not used ( because i was checking if it was defined and not the value) which lead to multiple instance of controller running at the same time. Also spawning multiple action server with different topic only work because they have the same node name.
 - _1 hour_ WIP on fixing gazebo movement crashing after lifting.
 
 ## Week 23
 
-### 22 Feb 2020
+### 22 Feb 2021
 
 - _2 hour_  Still tracking gazebo movement crashing. I believe its due to referencing the action server of the hand that crashed when asked to open the hand.
 
-### 23 Feb 2020
+### 23 Feb 2021
 
 - _2 hour_  Weekly meeting
 - _5 hour_ Still tracking the gazebo movement crashing. After implementing debugging (Mention in dissertation), the problem comes from moveit. Investigating more, it tries to reference a null pointer. Analyse with valgrind shows a lot of problems in moveit.
 - _2 hour_  Implementing pose tracking from moveit to own repo -> problem with colcon not finding a package
 
-### 24 Feb 2020
+### 24 Feb 2021
 
 - _1.5 hour_  Trying to solve moveit_servo import inside vr controller. Gave up and moved the vr controller to the moveie_servo folder. I think they messed up the export libraries ?
 - _0.5 hour_ Putting the file inside moveit_controller and symlinking inside the repo.
 - _0.5 hour_ Testing vr controller with the occulus. Works much better. The experience is almost smooth.
 
-### 25 Feb 2020
+### 25 Feb 2021
 
 - _3 hour_ Playing with moveit servo. Using panda.launch works as it is pure servo control from joint states. Trajectory does not work because goal keep getting rejected by server (May have to do with the fact that different urdf are used). Position of the hand is based of center of the rift playground. Unable to get any kind of rotation although it should work.
   
-### 26 Feb 2020
+### 26 Feb 2021
 
 - _2 hour_  Fixed gazebo crashing midway. Problem was caused by the async call return value. So now i have a sync call in a separate thread.
 - _2 hour_  WIP fixing hand opening. Opening, closing and reopening the hand at the start so that the gripper is in the right place. However during movement the gripper moves slightly to the right.
 - _1 hour_  Fixing webots run by forcing controller to connect to the right robot-< that was what causing the timeout error.
 
-### 27 Feb 2020
+### 27 Feb 2021
 
-- _2 hour_  Fixing grapher to add smoothing. Recording demo in webots and gazebot. 
+- _2 hour_  Fixing grapher to add smoothing. Recording demo in webots and gazebot.
 
-### Total Hours = 246.0
+### 1 March 2021
+
+- _0.5 hour_  Weekly slides
+- _1.5 hour_  Testing ignition and finding fixing it. Finding [ign_moveit2](https://github.com/AndrejOrsula/ign_moveit2) and testing it.
+
+### Total Hours = 248.0
