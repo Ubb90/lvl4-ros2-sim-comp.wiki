@@ -450,4 +450,13 @@
 - _0.5 hour_  Weekly slides
 - _1.5 hour_  Testing ignition and finding fixing it. Finding [ign_moveit2](https://github.com/AndrejOrsula/ign_moveit2) and testing it.
 
-### Total Hours = 248.0
+### 2 March 2021
+
+- _1 hour_  Weekly meeting
+- _1 hour_  Fixed quaternions
+
+### 3 March 2021
+
+- _3.5 hour_  Added the throw simulation to gazebo and webots
+
+### Total Hours = 253.5
