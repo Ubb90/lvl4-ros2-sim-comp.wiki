@@ -443,7 +443,7 @@
 
 ### 27 Feb 2021
 
-- _2 hour_  Fixing grapher to add smoothing. Recording demo in webots and gazebot.
+- _2 hour_  Fixing grapher to add smoothing. Recording demo in webots and gazebo.
 
 ### 1 March 2021
 
