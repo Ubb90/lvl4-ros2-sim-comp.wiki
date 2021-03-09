@@ -459,4 +459,24 @@
 
 - _3.5 hour_  Added the throw simulation to gazebo and webots
 
-### Total Hours = 253.5
+### 4 March 2021
+
+- _4 hour_  Dissertation planning
+
+### 6 March 2021
+
+- _4 hour_  Dissertation writing
+
+### 7 March 2021
+
+- _4 hour_  Dissertation writing
+  
+### 8 March 2021
+
+- _6 hour_  Dissertation writing
+  
+### 9 March 2021
+
+- _4 hour_  Dissertation writing
+  
+### Total Hours = 275.5
