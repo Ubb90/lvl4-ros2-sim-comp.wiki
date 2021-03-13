@@ -475,8 +475,17 @@
 
 - _6 hour_  Dissertation writing
   
-### 9 March 2021
+### 10 March 2021
+
+- _1 hour_  Dissertation writing
+- _1 hour_  Fixing grapher to handle missing programs at the start
+
+### 11 March 2021
 
 - _4 hour_  Dissertation writing
+
+### 12 March 2021
+
+- _2 hour_  Dissertation writing
   
-### Total Hours = 275.5
+### Total Hours = 279.5
