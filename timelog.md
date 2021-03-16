@@ -493,5 +493,13 @@
 - _1.5 hour_  Fixing graph and recorder
 - _1hour_  Added folder creation for recorder for automatic scripting
 - _1.5 hour_  Dissertation writing
-  
-### Total Hours = 283.5
+
+### 15 March 2021
+
+- _2 hour_  Dissertation writing
+
+### 16 March 2021
+
+- _4 hour_  Dissertation writing
+
+### Total Hours = 289.5
