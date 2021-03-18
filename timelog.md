@@ -502,4 +502,13 @@
 
 - _4 hour_  Dissertation writing
 
-### Total Hours = 289.5
+### 17 March 2021
+
+- _3 hour_  Adding our own implementation of throw for ignition
+
+### 18 March 2021
+
+- _2 hour_  Fixing recorder and adding all the simulation. The ignition one still need fixing
+- _1.5 hour_  Dissertation writing
+
+### Total Hours = 296.0
