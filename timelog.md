@@ -510,5 +510,9 @@
 
 - _2 hour_  Fixing recorder and adding all the simulation. The ignition one still need fixing
 - _1.5 hour_  Dissertation writing
+### 19 March 2021
 
-### Total Hours = 296.0
+- _2 hour_  Fixing recorder and adding all the simulation. The ignition one still need fixing
+- _1.5 hour_  Dissertation writing
+
+### Total Hours = 299.5
