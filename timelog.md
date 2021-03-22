@@ -510,9 +510,14 @@
 
 - _2 hour_  Fixing recorder and adding all the simulation. The ignition one still need fixing
 - _1.5 hour_  Dissertation writing
+  
 ### 19 March 2021
 
-- _2 hour_  Fixing recorder and adding all the simulation. The ignition one still need fixing
-- _1.5 hour_  Dissertation writing
+- _2 hour_  Fixing throw simulation in webots. Problem was the trajectory was not updated with the new value. Switching to pointer fixed it
+- _2 hour_  Adding velocity control-> simulation goes much faster. Problem was missing joints limit
 
-### Total Hours = 299.5
+### 20 March 2021
+
+- _5 hour_  Dissertation writing
+
+### Total Hours = 305.0
