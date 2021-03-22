@@ -520,4 +520,8 @@
 
 - _5 hour_  Dissertation writing
 
-### Total Hours = 305.0
+### 22 March 2021
+
+- _7 hour_  Fixing all the simulations
+
+### Total Hours = 312.0
