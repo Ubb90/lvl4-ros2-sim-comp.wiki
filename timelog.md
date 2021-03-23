@@ -473,6 +473,7 @@
   
 ### 8 March 2021
 
+- _1 hour_  Weekly meeting
 - _6 hour_  Dissertation writing
   
 ### 10 March 2021
@@ -500,6 +501,7 @@
 
 ### 16 March 2021
 
+- _1 hour_  Weekly meeting
 - _4 hour_  Dissertation writing
 
 ### 17 March 2021
@@ -524,4 +526,10 @@
 
 - _7 hour_  Fixing all the simulations
 
-### Total Hours = 312.0
+### 23 March 2021
+
+- _1 hour_  Weekly meeting
+- _5 hour_  Fixing the grapher and improve it
+- _3 hour_  Dissertation writing
+
+### Total Hours = 323.0
