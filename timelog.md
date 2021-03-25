@@ -532,4 +532,13 @@
 - _5 hour_  Fixing the grapher and improve it
 - _3 hour_  Dissertation writing
 
-### Total Hours = 323.0
+### 24 March 2021
+
+- _4 hour_  Dissertation Writing
+
+### 25 March 2021
+
+- _2 hour_  Dissertation Writing
+- _4 hour_  Fixing simulation for the last time
+
+### Total Hours = 333.0
