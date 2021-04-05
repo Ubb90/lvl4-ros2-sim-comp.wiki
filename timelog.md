@@ -567,7 +567,6 @@
 
 - _3 hour_  Dissertation rereading
 
-
 ### 1 April 2021
 
 - _1 hour_  Gerardo meeting concerning the dissertation
