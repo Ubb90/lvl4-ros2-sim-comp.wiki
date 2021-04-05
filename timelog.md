@@ -445,6 +445,8 @@
 
 - _2 hour_  Fixing grapher to add smoothing. Recording demo in webots and gazebo.
 
+## Week 24
+
 ### 1 March 2021
 
 - _0.5 hour_  Weekly slides
@@ -471,6 +473,8 @@
 
 - _4 hour_  Dissertation writing
   
+## Week 30
+
 ### 8 March 2021
 
 - _1 hour_  Weekly meeting
@@ -494,6 +498,8 @@
 - _1.5 hour_  Fixing graph and recorder
 - _1hour_  Added folder creation for recorder for automatic scripting
 - _1.5 hour_  Dissertation writing
+
+## Week 31
 
 ### 15 March 2021
 
@@ -522,6 +528,8 @@
 
 - _5 hour_  Dissertation writing
 
+## Week 32
+
 ### 22 March 2021
 
 - _7 hour_  Fixing all the simulations
@@ -547,6 +555,30 @@
 
 ### 28 March 2021
 
-- _3 hour_  Dissertation Writing
+- _3 hour_  Dissertation Writing and completed
+  
+## Week 33
 
-### Total Hours = 341.0
+### 29 March 2021
+
+- _2 hour_  Dissertation reread
+
+### 30 March 2021
+
+- _3 hour_  Dissertation rereading
+
+
+### 1 April 2021
+
+- _1 hour_  Gerardo meeting concerning the dissertation
+- _2 hour_  Fixing the commentary left by gerardo on the dissertation
+
+### 2 April 2021
+
+- _4 hour_  Writing vr code for testings, running the test and writing them in the dissertation
+
+### 5 April 2021
+
+- _4 hour_  Dissertation/Code Fixing and cleanup
+
+### Total Hours = 357.0
