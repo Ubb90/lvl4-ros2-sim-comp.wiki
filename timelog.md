@@ -565,19 +565,24 @@
 
 ### 30 March 2021
 
-- _3 hour_  Dissertation rereading
+- _3 hours_  Dissertation rereading
 
 ### 1 April 2021
 
 - _1 hour_  Gerardo meeting concerning the dissertation
-- _2 hour_  Fixing the commentary left by gerardo on the dissertation
+- _2 hours_  Fixing the commentary left by gerardo on the dissertation
 
 ### 2 April 2021
 
-- _4 hour_  Writing vr code for testings, running the test and writing them in the dissertation
+- _4 hours_  Writing vr code for testings, running the test and writing them in the dissertation
 
 ### 5 April 2021
 
-- _4 hour_  Dissertation/Code Fixing and cleanup
+- _4 hours_  Dissertation/Code Fixing and cleanup
 
-### Total Hours = 357.0
+### 6 April 2021
+
+- _3 hours_  Fixing and repeating the VR simulation 5 times
+- _4 hours_  Writing the presentation slides
+
+### Total Hours = 364.0
