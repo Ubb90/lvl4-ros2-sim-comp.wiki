@@ -585,4 +585,8 @@
 - _3 hours_  Fixing and repeating the VR simulation 5 times
 - _4 hours_  Writing the presentation slides
 
-### Total Hours = 364.0
+### 7 April 2021
+
+- _2 hours_  Practicing and recoding the presentation
+
+### Total Hours = 366.0
